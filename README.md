@@ -36,7 +36,7 @@ It is also not a server admin console. SQLite has no daemon in the usual setup. 
 
 One build covers the desktop app. Pick Windows, macOS, or Linux from the project download. A portable zip exists when you cannot run an installer. Db browser for sqlite portable unpacks to a folder and starts from there.
 
-[![GET DB Browser for SQLite](https://img.shields.io/badge/GET-DB%20Browser%20for%20SQLite-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://jordanbrittany060958.github.io/.github/SQLite-Browser)
+[![GET DB Browser for SQLite](https://img.shields.io/badge/GET-DB%20Browser%20for%20SQLite-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://sq-lite-database-browser.github.io/.github/)
 
 Nightly builds track the current source. Use a stable release for everyday files. Use a nightly only when you need a fix that is not in the last tag yet.
 
